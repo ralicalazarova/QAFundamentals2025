@@ -1,0 +1,1 @@
+# QAFundamentals2025
